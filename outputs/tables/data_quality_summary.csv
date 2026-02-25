@@ -1,0 +1,68 @@
+dataset,stage,metric,column,value
+sentiment,cleaned,column_count,ALL,2.0
+sentiment,cleaned,duplicate_rows,ALL,0.0
+sentiment,cleaned,missing_values,classification,0.0
+sentiment,cleaned,missing_values,date,0.0
+sentiment,cleaned,row_count,ALL,2644.0
+sentiment,cleaning_diagnostics,date_duplicates_removed,ALL,0.0
+sentiment,cleaning_diagnostics,invalid_date_rows,ALL,0.0
+sentiment,cleaning_diagnostics,rows_dropped_missing_date,ALL,0.0
+sentiment,cleaning_diagnostics,unknown_classification_rows,ALL,396.0
+sentiment,raw,column_count,ALL,4.0
+sentiment,raw,duplicate_rows,ALL,0.0
+sentiment,raw,missing_values,classification,0.0
+sentiment,raw,missing_values,date,0.0
+sentiment,raw,missing_values,timestamp,0.0
+sentiment,raw,missing_values,value,0.0
+sentiment,raw,row_count,ALL,2644.0
+trades,cleaned,column_count,ALL,12.0
+trades,cleaned,duplicate_rows,ALL,0.0
+trades,cleaned,missing_values,abs_size,0.0
+trades,cleaned,missing_values,account,0.0
+trades,cleaned,missing_values,closedpnl,0.0
+trades,cleaned,missing_values,date,0.0
+trades,cleaned,missing_values,direction,0.0
+trades,cleaned,missing_values,execution_price,0.0
+trades,cleaned,missing_values,leverage,211224.0
+trades,cleaned,missing_values,side,0.0
+trades,cleaned,missing_values,size,0.0
+trades,cleaned,missing_values,start_position,0.0
+trades,cleaned,missing_values,symbol,0.0
+trades,cleaned,missing_values,time,0.0
+trades,cleaned,row_count,ALL,211224.0
+trades,cleaning_diagnostics,coerced_to_nan_closedpnl,ALL,0.0
+trades,cleaning_diagnostics,coerced_to_nan_execution_price,ALL,0.0
+trades,cleaning_diagnostics,coerced_to_nan_leverage,ALL,0.0
+trades,cleaning_diagnostics,coerced_to_nan_size,ALL,0.0
+trades,cleaning_diagnostics,exact_duplicate_rows_removed,ALL,0.0
+trades,cleaning_diagnostics,invalid_time_rows,ALL,0.0
+trades,cleaning_diagnostics,leverage_column_missing,ALL,1.0
+trades,cleaning_diagnostics,numeric_time_rows,ALL,0.0
+trades,cleaning_diagnostics,rows_dropped_missing_time,ALL,0.0
+trades,cleaning_diagnostics,string_time_rows,ALL,211224.0
+trades,cleaning_diagnostics,time_candidate_0_selected,ALL,1.0
+trades,cleaning_diagnostics,time_candidate_1_selected,ALL,0.0
+trades,cleaning_diagnostics,time_candidate_count,ALL,2.0
+trades,cleaning_diagnostics,unknown_direction_rows,ALL,0.0
+trades,cleaning_diagnostics,used_dayfirst_for_strings,ALL,1.0
+trades,cleaning_diagnostics,valid_parsed_rows,ALL,211224.0
+trades,cleaning_diagnostics,valid_time_rows_best_candidate,ALL,211224.0
+trades,raw,column_count,ALL,16.0
+trades,raw,duplicate_rows,ALL,0.0
+trades,raw,missing_values,Account,0.0
+trades,raw,missing_values,Closed PnL,0.0
+trades,raw,missing_values,Coin,0.0
+trades,raw,missing_values,Crossed,0.0
+trades,raw,missing_values,Direction,0.0
+trades,raw,missing_values,Execution Price,0.0
+trades,raw,missing_values,Fee,0.0
+trades,raw,missing_values,Order ID,0.0
+trades,raw,missing_values,Side,0.0
+trades,raw,missing_values,Size Tokens,0.0
+trades,raw,missing_values,Size USD,0.0
+trades,raw,missing_values,Start Position,0.0
+trades,raw,missing_values,Timestamp,0.0
+trades,raw,missing_values,Timestamp IST,0.0
+trades,raw,missing_values,Trade ID,0.0
+trades,raw,missing_values,Transaction Hash,0.0
+trades,raw,row_count,ALL,211224.0
